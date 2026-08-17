@@ -3,6 +3,6 @@ pillow==12.3.0
 pandas==3.0.5
 torch==2.13.0
 transformers==4.57.6
-optimum==2.1.0
+optimum[onnxruntime]==2.1.0
 onnxruntime==1.28.0
-bcrypt
+bcrypt==5.0.0
